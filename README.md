@@ -1,3 +1,2 @@
-Nama: Azisah 
-NIM: (D0223520) 
-Prodi Informatika 
+Nama : Azisah Rahmawati 
+Nim : (D0223520) 
